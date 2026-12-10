@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="HomeScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/source/HomeScene.brs" />
+    <children>
+        <LayoutGroup id="layout" layoutDirection="vert" translation="[80,70]" itemSpacings="[18]">
+            <Label id="heading" text="RokuPeliculas" />
+            <Label id="intro" text="Películas y selección de fuentes" />
+            <Button id="browseButton" text="Probar flujo de películas" />
+            <Label id="status" text="Preparado. El motor de proveedores está pendiente de configuración." />
+            <Label id="movieInfo" text="" />
+            <Label id="sourceInfo" text="" />
+        </LayoutGroup>
+    </children>
+</component>
