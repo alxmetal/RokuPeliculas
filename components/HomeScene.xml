@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <component name="HomeScene" extends="Scene">
     <script type="text/brightscript" uri="pkg:/source/HomeScene.brs" />
+    <script type="text/brightscript" uri="pkg:/source/ProviderRegistry.brs" />
     <children>
         <LayoutGroup id="layout" layoutDirection="vert" translation="[80,70]" itemSpacings="[18]">
             <Label id="heading" text="RokuPeliculas" />
